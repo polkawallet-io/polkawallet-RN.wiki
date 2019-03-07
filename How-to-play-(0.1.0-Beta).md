@@ -71,7 +71,9 @@
 
  #### 1.2.4 Transfer DOT	
 
- > Will show transfer by copy address, You can scan toAddress's `QR`, too	
+ > Will show transfer by copy address, You can scan toAddress's `QR`, too
+ - Attach your address to the Riot community to get some test coins: <https://riot.im/app/#/room/#polkadot-watercooler:matrix.org> 
+	
  ![](https://qiniu.netsafe.org.cn/blog/屏幕快照2019-02-22下午12.58.31.png)	
 
 
