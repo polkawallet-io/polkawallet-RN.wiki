@@ -19,9 +19,9 @@
 
      - Then use **iphone** any QR Scanner to scan `DOWNLOAD` QR:	
 
- ![深度截图_选择区域_20190222120918](https://qiniu.netsafe.org.cn/blog/%E6%B7%B1%E5%BA%A6%E6%88%AA%E5%9B%BE_%E9%80%89%E6%8B%A9%E5%8C%BA%E5%9F%9F_20190222120918.png)  	
+ ![深度截图_选择区域_20190222120918](https://qiniu.netsafe.org.cn/blog/%E6%B7%B1%E5%BA%A6%E6%88%AA%E5%9B%BE_%E9%80%89%E6%8B%A9%E5%8C%BA%E5%9F%9F_20190222120918.png)  
 
-    - Then the **iphone** jump this same page, Click `APP DOWNLOAD`	
+Then the **iphone** jump this same page, Click `APP DOWNLOAD`	
 
  - When Click `APP DOWNLOAD`, Installation prompt pops up, click `install`. **Back to the main screen of the mobile phone, it is already there.**	
 
