@@ -64,7 +64,7 @@ Then the **iphone** jump this same page, Click `APP DOWNLOAD`
 >	
 > - The The default node is: `wss://poc3-rpc.polkadot.io/`	
 > -  I provide a devChain `ws://107.173.250.124:9944/`.**You can choose it**	
-> - Also you chan set your self remote or local node.	
+> - Also you can set your self remote or local node.	
  ![](https://qiniu.netsafe.org.cn/blog/屏幕快照2019-02-22下午12.52.57.png)	
 
  ----	
